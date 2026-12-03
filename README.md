@@ -9,7 +9,7 @@ Software developer with 4 years of prior industry experience in Quality Assuranc
 - **Testing, DevOps & AI:** Docker, Git / GitHub, JUnit / Mockito, Functional & Regression Testing, Linux, LLM APIs / AI Agents (Claude Code, n8n)
 
 **Active Engineering Focus**
-- **[`sar-tasking-pwa`](https://github.com/rowen-git/sar-tasking-pwa)** — Offline-first SAR satellite pass-prediction and tasking prototype ingesting real CelesTrak TLEs (SGP4), backed by Python/PostGIS spatial queries and idempotent client-server sync.
+
 
 **Links**
 [LinkedIn](https://www.linkedin.com/in/rowen-git)
